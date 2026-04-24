@@ -1,0 +1,57 @@
+V-RUST, e V-RUST IDE sono creati e scritti da Andrea De Villa.
+rientranti anche del rispettivo codice sorgente, estensioni, librerie, eseguibili, interpreti e compilatori.
+che ne rilascia il codice sorgente su GitHub e su piattaforme open-source sotto licenza GNU GENERAL PUBLIC LICENSE,VERSION 3 (GPL-3.0), che ne permettono la distribuzione e l'uso gratuito in ogni ambito, commerciale, scolastico, aziendale, non profit, governativo, non governativo, o di qualunque altra natura, purché ne venga sempre mantenuta l' attribuzione ai creatori.
+ATTENZIONE:
+A: attribuzione: tutte le modifiche o ridistribuzioni del codice sorgente o del programmato , devono sempre citare i creatori originali, Andrea De Villa, e la Community di V-RUST.
+B: responsabilità: io Andrea De Villa , non mi ritengo responsabile per usi impropri, dannosi o illegali dei software . L'utente finale si assume tutta la responsabilità dell'uso che fa del software.
+C: distribuire il codice sorgente modificato: come previsto dalla licenza GPL-3.0, qualsiasi modifica al codice sorgente del software deve essere rilasciata sotto la medesima licenza GNU GENERAL PUBLIC LICENSE,VERSION 3 (GPL-3.0).
+D: licenza: V-RUST è rilasciato sotto licenza GNU GENERAL PUBLIC LICENSE,VERSION 3 (GPL-3.0).
+ATTENZIONE:è vietato usare V-RUST per creare o distribuire software dannoso o illegale.
+E: qualsiasi uso improprio, o al fine di attività legali da parte dell'utente finale non può essere imputabile al suo cratore (Andrea De Villa), e/o alla comunità di sviluppo di V-RUST.
+Qualsiasi attività a fine illegale perpretrata dall'utente finale usando V-RUST, è al fine giuridico dell'a responsabilità legale, civile e penale interamente in capo all'utente finale.
+
+IMPORTANTE:
+V-RUST è un software creato con l'aiuto dell'IA, tuttavia le idee, istruzioni e qualsiasi cosa riconducibile all'originalità del codice è stata fatta dal suo creatore Andrea De Villa che ne detiene i diritti di copyright, secondo:
+le leggi italiane, europee, americane ed i rispettivi trattati internazionali.
+qualsiasi violazione delle condizioni della GNU GENERAL PUBLIC LICENSE (GPL-3.0) da parte dell'utente finale, si considera violazione di copyright. E sarà perseguibile legalmente in base alle leggi vigenti in Italia, in Europa,negli Stati Uniti ed i rispettivi trattati internazionali, e/o in base alle leggi del luogo in cui viene commessa la violazione.
+
+DISCLAIMER:
+Spero che questo programma sia utilizzato in modo appropriato ed etico, e che contribuirà positivamente allo sviluppo e all'apprendimento della programmazione in futuro.Grazie per la vostra comprensione e la collaborazione.
+
+V-RUST viene fornito così come è', senza garanzie di alcun tipo, esplicite o implicite, incluse, ma non limitate, le garanzie di commerciabilità, idoneità per uno scopo particolare e non violazione.
+il codice sorgente, e tutto quello fin d'ora creato è disponibile sull'apposito repository di GitHub.
+
+L'autore non si assume alcuna responsabilità per eventuali malfunzionamenti o errori presenti nel codice, né per i danni diretti o indiretti che potrebbero derivarne. L'utente finale si assume la piena responsabilità dell'utilizzo del programma.
+
+L'autore incoraggia la comunità ad utilizzare al meglio V-RUST per scopi creativi, educativi e di sviluppo software, in modo etico e responsabile. Infine, si ringrazia la community che supporta il progetto V-RUST.GRAZIE DAL TEAM DI SVILUPPO DI V-RUST.
+Viene inoltre incoraggiata la collaborazione e il contributo della comunità per migliorare il linguaggio e il suo ecosistema.
+
+Ora l'autore, Andrea De Villa, dichiara apertamente che il codice di V-RUST, in qualsiasi forma sia (fonte, binario, libreria, dipendenza, libreria, IDE, toolchain, ecc.) è rilasciato sotto licenza GNU GENERAL PUBLIC LICENSE,VERSION 3 (GPL-3.0).
+È pertanto espressamente vietato e severamente proibito, l'uso, la copia, la redistribuzione, la modifica o la distribuzione di qualsiasi parte del codice di V-RUST senza il consenso esplicito e scritto dell'autore.
+Tuttavia, è consentito l'utilizzo di V-RUST per scopi educativi, di ricerca e di sviluppo software, purché vengano rispettate le condizioni previste dalla licenza GPL-3.0.
+Qualsiasi violazione di questi termini sarà perseguita legalmente. GRAZIE PER LA VOSTRA COMPRENSIONE.
+
+Ora l'autore, Andrea De Villa, dichiara gli scopi per cui è nato V-RUST:
+1.Creare un linguaggio di programmazione che sia facile da imparare e da usare.
+2.Creare un linguaggio di programmazione che sia potente e versatile.
+3.Creare un linguaggio di programmazione che sia divertente da usare.
+4.Creare un linguaggio di programmazione che sia utile per scopi educativi e di sviluppo software.
+
+ORIGINE DI V-RUST:
+V-RUST è un linguaggio di programmazione moderno, potente e versatile, basato su Rust, progettato per essere facile da imparare e da usare, ma allo stesso tempo abbastanza potente da essere utilizzato per scopi professionali.
+
+CARATTERISTICHE:
+V-RUST è un linguaggio di programmazione moderno, potente e versatile, progettato per essere facile da imparare e da usare, ma allo stesso tempo abbastanza potente da essere utilizzato per scopi professionali.
+
+SINTASSI:
+V-RUST è un linguaggio di programmazione moderno, potente e versatile, progettato per essere facile da imparare e da usare, ma allo stesso tempo abbastanza potente da essere utilizzato per scopi professionali.
+
+DA SOTTOLINEARE:
+V-RUST è un linguaggio di programmazione innovativo e moderno creato in perfetta collaborazione tra uomo e intelligenza artificiale.
+V-RUST può essere usato sia per la più semplice APP, fino alla creazione e programmazione di videogiochi e motori di gioco, inoltre è versatile, potente e compatibile con Rust e altri linguaggi tra cui tutti gli assembler x86. 
+V-RUST essendo basato su Rust può essere unito all'Assembli (NASM e FASM per citare i due più famosi), per la creazione di interfacce grafiche,motori grafici 2D e 3D,motori fisici, IA, fino anche alla crazione di interi sistemi operativi e integrabile anche nel Kernel Linux e molto altro ancora. 
+Spero che vi piaccia V-RUST e che lo usiate per creare cose bellissime. GRAZIE.
+
+In fine l'autore Andrea De Villa incoraggia apertamente tutti i programmatori e i dev della community che vorranno integrare e/o fare il porting di V-RUST su altre piattaforme come Mac OS, Linux, BSD e molti altri OS e/o architetture.
+
+L'autore ringrazia anticipatamente chiunque vorrà usare V-RUST per i vari scopi sopra citati.

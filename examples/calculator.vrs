@@ -1,0 +1,21 @@
+import io;
+import math;
+
+fn main() -> void {
+    io.println("--- CALCOLATRICE V-RUST ---");
+    let a: i32 = 15;
+    let b: i32 = 5;
+    
+    io.println("Numeri scelti: 15 e 5");
+    
+    let somma: i32 = a + b;
+    let differenza: i32 = a - b;
+    let prodotto: i32 = a * b;
+    let quoziente: i32 = a / b;
+    
+    if somma > 10 {
+        io.println("La somma è maggiore di 10!");
+    }
+    
+    io.println("Calcoli completati.");
+}
