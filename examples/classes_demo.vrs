@@ -1,0 +1,35 @@
+import io;
+
+class Giocatore {
+    pub nome: string;
+    pub punteggio: i32;
+
+    pub fn new(nome_giocatore: string) -> Giocatore {
+        let g: Giocatore = Giocatore {
+            nome: nome_giocatore,
+            punteggio: 0
+        };
+        return g;
+    }
+
+    pub fn aggiungi_punti(self, punti: i32) -> void {
+        self.punteggio = self.punteggio + punti;
+    }
+}
+
+fn main() -> void {
+    let g1: Giocatore = Giocatore.new("Eroe");
+    g1.aggiungi_punti(100);
+
+    if g1.punteggio > 50 {
+        io.println("Ottimo punteggio!");
+    } else {
+        io.println("Devi migliorare!");
+    }
+
+    let i: i32 = 0;
+    while i < 3 {
+        io.println("Ciclo while!");
+        i = i + 1;
+    }
+}
